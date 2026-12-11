@@ -1,7 +1,12 @@
 window.document.addEventListener("DOMContentLoaded", function (event) {
+  // Time
+  const timeSpan = document.createElement('span')
+    timeSpan.textContent = 'Mondays 3:30-6pm'
+    timeSpan.classList.add('sidebar-subtitle')
+  const timeBr = document.createElement('br')
   // Room
   const roomSpan = document.createElement('span')
-    roomSpan.textContent = 'M 3:30-6, White-Gravenor 208'
+    roomSpan.textContent = 'White-Gravenor 208'
     roomSpan.classList.add('sidebar-subtitle')
   const roomBr = document.createElement('br')
   // Term
@@ -26,6 +31,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   const emailBr = document.createElement('br')
 
   const sidebarDiv = document.getElementsByClassName('sidebar-title')[0]
+  sidebarDiv.append(timeBr, timeSpan)
   sidebarDiv.append(roomBr, roomSpan)
   sidebarDiv.append(termBr, termSpan)
   sidebarDiv.append(emailBr, emailSpan)
