@@ -1,0 +1,279 @@
+---
+title: "Lecture 4: Storytelling and Visual Narratives"
+date: 2027-02-08
+date-format: full
+lecnum: 4
+categories:
+  - "Class Sessions"
+bibliography: "../_DSAN5200.bib"
+format:
+  revealjs:
+    df-print: kable
+    output-file: slides.html
+    footer: "{{< var weeks.4.footer >}}"
+    echo: true
+    code-fold: show
+    scrollable: true
+    slide-number: true
+  html:
+    df-print: kable
+    output-file: "index.html"
+    echo: true
+    code-fold: show
+---
+
+::: {.content-visible unless-format="revealjs"}
+
+<center>
+<a class="h2" href="./slides.html" target="_blank">Open slides in new window &rarr;</a>
+</center>
+
+:::
+
+## {.smaller background-image="images/eggers.jpg" background-size="135vh"}
+
+## Storytelling with Data {.smaller}
+
+* Often, your jobs as a data scientist is to be an effective communicator
+
+* There is more to communication than numbers on a paper
+
+::: {.column width="60%"}
+![](img/story-graph.png){fig-align="center" height=300 width=600}
+:::
+::: {.column width="37%"}
+>Data stories appear to be most effective when they have constrained interaction at various checkpoints within a narrative, allowing the user to explore the data without veering too far from the intended narrative.
+:::
+
+<!-- ## {background-image="https://venngage-wordpress.s3.amazonaws.com/uploads/2021/02/datastorytelling.jpeg" background-size="contain"} -->
+
+## What is Data Storytelling?
+
+![](img/2023-02-13-11-55-59.png){fig-align="center"}
+
+::: {.notes}
+https://venngage.com/blog/data-storytelling/
+:::
+
+## Components of a data story
+![](img/2023-02-13-12-00-56.png){fig-align="center"}
+
+## Storytelling is abstract
+
+It is **not** merely:
+
+* a technical matter of creating an image
+
+* designing the right chart
+
+:::{.fragment}
+Rather it is:
+
+* the broader considerations that impact nearly every decision you make in the way you frame and present a project
+
+:::
+
+::: {.notes}
+The story is the culmination of distilling the information and insights gathered through the analytic process
+
+It is often represented by a series of well chosen and developed visualization, but these visualizations reflect
+intentional design choices based on your understanding of the data, the story and your audience
+
+
+:::
+
+## Telling Your Data Story {.smaller}
+
+**Story components**
+
+To tell a story you have to define a story
+
+> A story is how what happens affects someone who is trying to achieve what turns out to be a difficult goal, and how they change as a result
+
+1. Plot: how the story unfolds
+2. Protagonist: the main character
+3. Problem: a difficult goal for the protagonist to achieve
+4. Transformation - the "so what?": how the protagonist changes as a result
+
+## Story linearity
+
+* Whether driven by time or logic, stories are typically is linear
+
+* Beginning, middle and end
+
+::: {.r-stack}
+![](img/story1.png){.fragment fig-align="center"}
+
+![](img/story2.png){.fragment fig-align="center"}
+
+![](img/story3.png){.fragment fig-align="center"}
+:::
+
+::: {.notes}
+Every story is linear, with a well-defined beginning, middle and end. However, those pieces don't have to take
+equal time. 
+
+Stories have pacing, which creates tension and interest, and makes the storytelling more compelling.
+:::
+
+## Traditional vs. Data Stories
+
+![](img/2023-02-13-12-08-06.png){fig-align="center" width=500}      
+
+<sup><sup>[source](https://bluemoondigital.co/our-blog/5-elements-storytelling-data/)</sup></sup>
+
+<!-- ## {background-image="img/storytelling.png" background-size="contain"} -->
+
+## *A*ristotle vs. *B*recht
+
+* Sometimes you **don't want to** "resolve" the tension!
+* **Aristotelian** drama: audience goes home "satisfied"
+  * The story is wrapped up, all of the loose ends are tied up, and everything resolves (whether in a happy or sad ending)
+* **Brechtian** drama: audience is left with discomfort, ambiguity, unresolved tension
+  * Sounds like something you **wouldn't** want to do (and you don't, in many cases), but sometimes can be more effective for spurning people to action!
+
+## Common visual narrative Genres
+
+![](img/2023-02-13-12-23-04.png){fig-align="center"}
+
+<!-- ## {background-image="img/visual-genres.png" background-size="contain"} -->
+
+## Standard Infographics {.smaller .crunch-title}
+
+* An infographic is a collection of imagery, data visualizations, and minimal text that gives an easy-to-understand overview of a topic.   
+![](img/2023-02-13-12-24-29.png){fig-align="center" width=800}
+
+<!-- ## {background-image="img/std-infograph.png" background-size="contain"} -->
+
+## Data Infographics {.smaller .crunch-title}
+
+* Data infographics are infographics that rely entirely or mostly on numbers to tell the story. This often includes data viz, such as charts and graphs, but not always.    
+![](img/2023-02-13-12-26-29.png){fig-align="center" width=820}
+
+<!-- ## {background-image="img/data-infograph.png" background-size="contain"} -->
+
+## Research posters {.smaller}
+
+* Even research poster construction requires a narrative flow!
+
+![](img/2023-02-13-12-40-29.png){fig-align="center" width=700}
+
+<!-- ## {background-image="img/posters.png" background-size="contain"} -->
+
+## Scientific papers structure
+
+![](img/2023-02-13-12-30-52.png){fig-align="center"}
+
+<!-- ## {background-image="img/papers.png" background-size="contain"} -->
+
+## Developing knowledge content
+
+![](img/2023-02-13-12-42-28.png){fig-align="center"}
+
+<!-- ## {background-image="img/shander.png" background-size="contain"} -->
+
+::: {.notes}
+Bill Shander talks about different levels of content engagement. We'll describe these in the next few slides
+
+
+:::
+
+## Primary communication tools
+
+![](img/2023-02-13-12-47-23.png){fig-align="center" width=850}
+<!-- ## {background-image="img/communication-tools.png" background-size="contain"} -->
+
+
+## Engagement levels-1
+
+![](img/2023-02-13-12-35-29.png){fig-align="center" width=900}
+
+<!-- ## {background-image="img/engagement1.png" background-size="contain"} -->
+
+## Engagement levels-2
+
+<!-- ## {background-image="img/engagement2.png" background-size="contain"} -->
+
+![](img/2023-02-13-12-35-52.png){fig-align="center"}
+
+<!-- ## {background-image="img/tips.png" background-size="contain"} -->
+
+## Storytelling tips
+
+![](img/2023-02-13-12-36-51.png){fig-align="center"}
+
+
+## Author vs reader driven
+
+![](img/2023-02-13-12-38-42.png){fig-align="center"}
+
+<!-- ## {background-image="img/driven.png" background-size="contain"} -->
+
+## Repetition and Redundancy
+
+
+The old adage on how to present anything:
+
+* Tell them what you are going to tell them
+* Then tell them
+* Then tell them what you just told them
+
+## Awesome data driven viz narratives
+
+- The New York Times
+- Wall Stree Journal
+- The Washington Post
+- FiveThirtyEight
+- The Economist
+- [Financial Times](https://www.ft.com/visual-and-data-journalism)
+- [The Pudding](https://pudding.cool/)
+
+## The Pudding's process: {.smaller}
+
+### By Ilia Blinderman
+1. Storytelling is complicated
+2. Who is your audience
+3. Focus broadly or narrowly
+4. Complexity of the finding after analysis
+5. Progressing through the arguments
+6. Arriving at the conclusion
+
+:::{.fragment}
+
+### Resources
+
+<https://pudding.cool/process/how-to-make-dope-shit-part-1/>
+
+<https://pudding.cool/process/how-to-make-dope-shit-part-2/>
+
+<https://pudding.cool/process/how-to-make-dope-shit-part-3/>
+
+:::
+
+## Scrollytelling ([Bill Shander](https://billshander.com))
+
+<https://medium.com/nightingale/the-past-present-and-future-of-scrollytelling-10dd37dc1003>
+
+<https://medium.com/nightingale/from-storytelling-to-scrollytelling-a-short-introduction-and-beyond-fbda32066964>
+
+<https://medium.com/@billshander/how-to-tell-stories-and-weave-a-cohesive-narrative-with-data-a56dea3d1d67>
+
+## Other resources and examples
+
+<https://opensourcelibs.com/lib/rolldown>
+
+<https://elementor.com/blog/guide-to-scrollytelling/>
+
+<https://www.visualstorytell.com/blog/what-is-visual-storytelling>
+
+<https://mathisonian.github.io/idyll/scaffolding-interactives/>
+
+<https://idl.cs.washington.edu/>
+
+<https://distill.pub/2020/communicating-with-interactive-articles/>
+
+# Break
+
+Let's take a 10 minute break before moving onto the lab.
+
+![](img/2023-01-11-15-32-08.png){fig-align="center" width=600}

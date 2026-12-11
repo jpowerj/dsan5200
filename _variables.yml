@@ -1,0 +1,77 @@
+registrar:
+  start-date: 2027-01-13
+  first-lecture-date: 2027-01-13
+  last-lecture-date: 2027-05-03
+  end-date: 2027-05-15
+weeks:
+  - weeknum: 1
+    title: "Week 1: Course Intro, Data Viz Starter Kit"
+    footer: "DSAN 5200 W01: Course Intro"
+    date: 2027-01-13
+    date-full: "Wednesday, January 13"
+    date-md: "Jan 13"
+  - weeknum: 2
+    title: "Week 2: Visual Encodings, Color Theory"
+    footer: "DSAN 5200 W02: Color Theory"
+    date: 2027-01-25
+    date-md: "Jan 25"
+  - weeknum: 3
+    title: "Week 3: Choosing the Right Visualization"
+    footer: "DSAN 5200 W03"
+    date: 2027-02-01
+    date-md: "Feb 1"
+  - weeknum: 4
+    title: "Week 4"
+    footer: "DSAN 5200 W04"
+    date: 2027-02-08
+    date-md: "Feb 8"
+  - weeknum: 5
+    title: "Week 5"
+    footer: "DSAN 5200 W05"
+    date: 2027-02-16
+    date-md: "Feb 16"
+  - weeknum: 6
+    title: "Week 6"
+    footer: "DSAN 5200 W06"
+    date: 2027-02-22
+    date-md: "Feb 22"
+  - weeknum: 7
+    title: "Week 7"
+    footer: "DSAN 5200 W07"
+    date: 2027-03-08
+    date-md: "Mar 8"
+  - weeknum: 8
+    title: "Week 8"
+    footer: "DSAN 5200 W08"
+    date: 2027-03-15
+    date-md: "Mar 15"
+  - weeknum: 9
+    title: "Week 9"
+    footer: "DSAN 5200 W09"
+    date: 2027-03-22
+    date-md: "Mar 22"
+  - weeknum: 10
+    title: "Week 10: Visualizing Big Data"
+    footer: "DSAN 5200 W10: Visualizing Big Data"
+    date: 2027-04-05
+    date-md: "Apr 5"
+  - weeknum: 11
+    title: "Week 11: Visualization for Machine Learning"
+    footer: "DSAN 5200 W11: Visualization for ML"
+    date: 2027-04-12
+    date-md: "Apr 12"
+  - weeknum: 12
+    title: "Week 12: Getting Visualizations Onto the Web"
+    footer: "DSAN 5200 W12: Getting Visualizations Onto the Web"
+    date: 2027-04-19
+    date-md: "Apr 19"
+  - weeknum: 13
+    title: "Week 13: Integrating Python and R into Tableau"
+    footer: "DSAN 5200 W13: Tableau x Python / R"
+    date: 2027-04-26
+    date-md: "Apr 26"
+  - weeknum: 14
+    title: "Week 14: Dashboards"
+    footer: "DSAN 5200 W14: Dashboards"
+    date: 2027-05-03
+    date-md: "May 3"

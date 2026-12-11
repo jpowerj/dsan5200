@@ -1,0 +1,36 @@
+---
+title: "DSAN 5200: Advanced Data Visualization"
+subtitle: "Section 01, Mondays, 3:30-6pm, White-Gravenor 208"
+author:
+  - name: "Jeff Jacobs"
+    email: "jj1088@georgetown.edu"
+institute: "Georgetown University, Spring 2027"
+listing:
+  sort-ui: false
+  filter-ui: false
+  type: table
+  include:
+    categories: "{Class Sessions}"
+  fields: [title,date]
+  sort: "lecnum asc"
+  table-hover: true
+#  date-format: full
+  date-format: "MMMM D"
+format: html
+---
+
+::: {.callout-note title="Holidays / Irregular Lecture Days"}
+
+Please keep in mind the following dates, when course meetings will be shifted or skipped:
+
+* **Wednesday, January 13**: The **Week 1 meeting** falls on a **Wednesday**, as the University follows a Monday schedule on this day
+* **Monday, January 18**: No class due to Martin Luther King, Jr. Day
+* **Tuesday, February 16**: The **Week 5 meeting** falls on a **Tuesday**, since the University follows a Monday schedule on this day
+* **Monday, March 1**: No class due to Georgetown's 2027 Spring Break
+* **Monday, March 29**: No class due to Georgetown's Easter Break
+
+:::
+
+Welcome! This webpage contains slides, [resources](resources.qmd), and auxiliary [writeups](writeups/index.qmd) for Prof. Jeff's **Monday section (Section 01)** of *DSAN 5200: Advanced Data Visualization*, Spring 2027 at Georgetown University.
+
+The section takes place on **Mondays from 3:30pm to 6:00pm** in **White-Gravenor, Room 208**.

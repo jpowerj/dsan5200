@@ -1,0 +1,39 @@
+---
+title: "Week 9"
+date: 2027-03-22
+date-format: full
+lecnum: 9
+categories:
+  - "Class Sessions"
+bibliography: "../_DSAN5200.bib"
+format:
+  revealjs:
+    df-print: kable
+    output-file: slides.html
+    footer: "{{< var weeks.9.footer >}}"
+    echo: true
+    code-fold: show
+    scrollable: true
+    slide-number: true
+  html:
+    df-print: kable
+    output-file: "index.html"
+    echo: true
+    code-fold: show
+---
+
+::: {.content-visible unless-format="revealjs"}
+
+<center>
+<a class="h2" href="./slides.html" target="_blank">Open slides in new window &rarr;</a>
+</center>
+
+:::
+
+## Agenda
+
+* OJS Recap: <a href='https://observablehq.com/@observablehq/how-observable-runs' target='_blank'>Topological Data Flow <i class='bi bi-box-arrow-up-right ps-1'></i></a>
+* Project Specifications
+* Getting Plotly working (in both R and Python) on <a href='https://posit.cloud/' target='_blank'>Posit.Cloud <i class='bi bi-box-arrow-up-right ps-1'></i></a>!
+* Vega, Vega-Lite, Altair Preview (<a href='https://gu-dsan.github.io/5200-spring-2024/slides/week-06.html#/title-slide' target='_blank'>Main course page <i class='bi bi-box-arrow-up-right ps-1'></i></a>)
+

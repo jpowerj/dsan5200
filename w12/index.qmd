@@ -1,0 +1,75 @@
+---
+title: "Week 12: Getting Visualizions onto the Web"
+date: 2027-04-19
+date-format: full
+lecnum: 12
+categories:
+  - "Class Sessions"
+bibliography: "../_DSAN5200.bib"
+format:
+  revealjs:
+    df-print: kable
+    output-file: slides.html
+    footer: "{{< var weeks.12.footer >}}"
+    echo: true
+    code-fold: show
+    scrollable: true
+    slide-number: true
+    simplemenu:
+      flat: true
+      barhtml:
+        header: "<div class='menubar'><span style='position: absolute; left: 8; padding-left: 8px;'><a href='./index.html'>&larr; Return to Notes</a></span><ul class='menu'></ul></div>"
+      scale: 0.5
+    revealjs-plugins:
+      - simplemenu
+  html:
+    df-print: kable
+    output-file: "index.html"
+    echo: true
+    code-fold: show
+---
+
+::: {.content-visible unless-format="revealjs"}
+
+<center>
+<a class="h2" href="./slides.html" target="_blank">Open slides in new window &rarr;</a>
+</center>
+
+:::
+
+# Web apps without rolling your own server {data-stack-name="Serverless"}
+
+## GitHub Pages
+
+* Most basic: GitHub Pages (web app must be *rendered* to html, hence quarto)
+
+## Streamlit
+
+* Streamlit map -- benefits: write directly in Python without worrying about compilation to html via quarto; using GSheets as DB, but also many many drawbacks of streamlit
+* Live coding: make the basics of the map app [sidebar, main window, sl.Map(), Geocoding API
+
+## Vercel
+
+* Vercel + Next.js: Marxdb, DailyAtrocity
+* *Pre-caching* all of the possible views -- for example, if they're visualizing 50 states, they can pre-render those 50, at urls like /al, /az, etc
+
+# Cloud functions {data-stack-name="Cloud Functions"}
+
+## Halfway Between Web Apps and Full-On Servers
+
+* GCS: A quick-and-dirty "hack" for replacing actual storage space on server
+
+# Web apps *with* your own server {data-stack-name="Web Servers and VMs"}
+
+## Flask!
+
+* Bridges the gap between Cloud functions and... Apache
+* Obvious disadvantage: cost (even worse than cloud functions)
+* Advantages: Run anything at all, beyond just Python
+* Multiple domains, subdomains, etc.
+
+## Flask Lab
+
+* Hello world but also with parameters; reasons to use GET vs POST
+* How does it help with viz?
+* Immediate answer: take an app with big big data file on HDD $\rightarrow$ load dynamically via GET request in Flask app!
